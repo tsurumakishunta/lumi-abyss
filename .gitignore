@@ -1,0 +1,9 @@
+# Only the finished page and its accompanying notices belong here.
+*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/THIRD_PARTY_NOTICES.md
+!/docs/
+!/docs/.nojekyll
+!/docs/index.html
